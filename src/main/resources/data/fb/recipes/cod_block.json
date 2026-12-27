@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:cod"
+    }
+  },
+  "result": {
+    "item": "fb:cod_block",
+    "count": 1
+  }
+}

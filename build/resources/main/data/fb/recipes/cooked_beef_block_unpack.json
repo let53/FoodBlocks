@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fb:cooked_beef_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cooked_beef",
+    "count": 9
+  }
+}

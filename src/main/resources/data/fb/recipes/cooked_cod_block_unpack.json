@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fb:cooked_cod_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cooked_cod",
+    "count": 9
+  }
+}

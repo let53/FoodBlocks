@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fb:glow_berries_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:glow_berries",
+    "count": 9
+  }
+}

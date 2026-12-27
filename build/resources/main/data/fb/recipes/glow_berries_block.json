@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:glow_berries"
+    }
+  },
+  "result": {
+    "item": "fb:glow_berries_block",
+    "count": 1
+  }
+}

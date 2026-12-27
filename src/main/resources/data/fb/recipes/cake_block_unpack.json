@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fb:cake_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cake",
+    "count": 9
+  }
+}

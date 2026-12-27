@@ -1,0 +1,7 @@
+Java Launcher: /data/data/com.termux/files/usr/lib/jvm/java-17-openjdk/bin/java
+Arguments: '--inJar, /data/data/com.termux/files/home/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.5/forge-1.20.1-47.4.5-injected.jar, --outJar, /data/data/com.termux/files/home/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.5_mapped_official_1.20.1/forge-1.20.1-47.4.5_mapped_official_1.20.1.jar, --logFile, accesstransform.log, --atFile, /storage/FC92-6E4C/Java/fb/build/_atJar_4/parent_at.cfg'
+Classpath:
+ - /data/data/com.termux/files/home/.gradle/caches/forge_gradle/maven_downloader/net/minecraftforge/accesstransformers/8.2.14/accesstransformers-8.2.14-fatjar.jar
+Working directory: /storage/FC92-6E4C/Java/fb/build/_atJar_4
+Main class: net.minecraftforge.accesstransformer.TransformerProcessor
+====================================

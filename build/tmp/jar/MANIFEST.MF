@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: fb
+Specification-Vendor: LetStudio
+Specification-Version: 1
+Implementation-Title: fb
+Implementation-Version: 1.0.0
+Implementation-Vendor: LetStudio
+Implementation-Timestamp: 2026-12-27T15:28:04+0000
+

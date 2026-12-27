@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:cake"
+    }
+  },
+  "result": {
+    "item": "fb:cake_block",
+    "count": 1
+  }
+}

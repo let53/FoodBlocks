@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:cooked_beef"
+    }
+  },
+  "result": {
+    "item": "fb:cooked_beef_block",
+    "count": 1
+  }
+}

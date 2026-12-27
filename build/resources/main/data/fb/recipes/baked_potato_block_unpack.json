@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fb:baked_potato_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:baked_potato",
+    "count": 9
+  }
+}
