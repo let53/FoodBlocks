@@ -27,6 +27,8 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.slf4j.Logger;
+import com.mojang.serialization.Codec;
+import net.minecraftforge.common.loot.IGlobalLootModifier;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(fb.MODID)
@@ -39,6 +41,12 @@ public class fb
     // Create a Deferred Register to hold Blocks which will all be registered under the "examplemod" namespace
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, MODID);
     // Create a Deferred Register to hold Items which will all be registered under the "examplemod" namespace
+    public static final DeferredRegister<Codec<? extends IGlobalLootModifier>> LOOT_MODIFIER_SERIALIZERS =
+        DeferredRegister.create(ForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, MODID);
+
+    public static final RegistryObject<Codec<? extends IGlobalLootModifier>> ADD_ITEM =
+        LOOT_MODIFIER_SERIALIZERS.register("add_item", () -> AddItemModifier.CODEC);
+    
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
     // Create a Deferred Register to hold CreativeModeTabs which will all be registered under the "examplemod" namespace
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
@@ -142,12 +150,18 @@ public class fb
     // Spider eye block
     public static final RegistryObject<Block> SPIDER_EYE_BLOCK = BLOCKS.register("spider_eye_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.5f, 0.5f)));
     public static final RegistryObject<Item> SPIDER_EYE_BLOCK_ITEM = ITEMS.register("spider_eye_block", () -> new BlockItem(SPIDER_EYE_BLOCK.get(), new Item.Properties()));
+    // Mandarin
+    public static final RegistryObject<Item> MANDARIN_ITEM = ITEMS.register("mandarin", () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+            .alwaysEat().nutrition(4).saturationMod(2f).build())));
+    // Mandarin block
+    public static final RegistryObject<Block> MANDARIN_BLOCK = BLOCKS.register("mandarin_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.5f, 0.5f)));
+    public static final RegistryObject<Item> MANDARIN_BLOCK_ITEM = ITEMS.register("mandarin_block", () -> new BlockItem(MANDARIN_BLOCK.get(), new Item.Properties()));
 
 
     
 
     // Creates a creative tab with the id "examplemod:example_tab" for the example item, that is placed after the combat tab
-    public static final RegistryObject<CreativeModeTab> FOOD_BLOCKS_TAB = CREATIVE_MODE_TABS.register("FoodBlocks", () -> CreativeModeTab.builder()
+    public static final RegistryObject<CreativeModeTab> FOOD_BLOCKS_TAB = CREATIVE_MODE_TABS.register("foodblocks", () -> CreativeModeTab.builder()
             .withTabsBefore(CreativeModeTabs.COMBAT)
             .icon(() -> CARROT_BLOCK_ITEM.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
@@ -184,6 +198,8 @@ public class fb
                 output.accept(PUMPKIN_PIE_BLOCK_ITEM.get());
                 output.accept(ROTTEN_FLESH_BLOCK_ITEM.get());
                 output.accept(SPIDER_EYE_BLOCK_ITEM.get());
+                output.accept(MANDARIN_ITEM.get());
+                output.accept(MANDARIN_BLOCK_ITEM.get());
             }).build());
 
     public fb(FMLJavaModLoadingContext context)
@@ -205,7 +221,7 @@ public class fb
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
-
+        LOOT_MODIFIER_SERIALIZERS.register(modEventBus);
         // Register our mod's ForgeConfigSpec so that Forge can create and load the config file for us
         context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
@@ -218,8 +234,7 @@ public class fb
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS)
-            event.accept(CARROT_BLOCK_ITEM);
+        
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

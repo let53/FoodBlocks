@@ -31,5 +31,7 @@
   "block.fb.cake_block": "Блок торта",
   "block.fb.pumpkin_pie_block": "Блок тыквенного пирога",
   "block.fb.rotten_flesh_block": "Блок гнилой плоти",
-  "block.fb.spider_eye_block": "Блок паучих глаз"
+  "block.fb.spider_eye_block": "Блок паучих глаз",
+  "item.fb.mandarin": "Мандарин",
+  "block.fb.mandarin_block": "Блок мандаринов"
 }

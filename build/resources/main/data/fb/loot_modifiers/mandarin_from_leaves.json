@@ -1,0 +1,14 @@
+{
+  "type": "fb:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:block_state_property",
+      "block": "minecraft:oak_leaves"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.10
+    }
+  ],
+  "item": "fb:mandarin"
+}

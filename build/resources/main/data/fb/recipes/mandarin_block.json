@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:mandarin"
+    }
+  },
+  "result": {
+    "item": "fb:mandarin_block",
+    "count": 1
+  }
+}
