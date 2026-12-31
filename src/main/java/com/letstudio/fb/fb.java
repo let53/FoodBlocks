@@ -156,7 +156,13 @@ public class fb
     // Mandarin block
     public static final RegistryObject<Block> MANDARIN_BLOCK = BLOCKS.register("mandarin_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.5f, 0.5f)));
     public static final RegistryObject<Item> MANDARIN_BLOCK_ITEM = ITEMS.register("mandarin_block", () -> new BlockItem(MANDARIN_BLOCK.get(), new Item.Properties()));
-
+    // Ice cream
+    public static final RegistryObject<Item> ICE_CREAM_ITEM = ITEMS.register("ice_cream", () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+            .alwaysEat().nutrition(4).saturationMod(2f).build())));
+    // Ice cream block
+    public static final RegistryObject<Block> ICE_CREAM_BLOCK = BLOCKS.register("ice_cream_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.5f, 0.5f)));
+    public static final RegistryObject<Item> ICE_CREAM_BLOCK_ITEM = ITEMS.register("ice_cream_block", () -> new BlockItem(ICE_CREAM_BLOCK.get(), new Item.Properties()));
+    
 
     
 
@@ -200,6 +206,8 @@ public class fb
                 output.accept(SPIDER_EYE_BLOCK_ITEM.get());
                 output.accept(MANDARIN_ITEM.get());
                 output.accept(MANDARIN_BLOCK_ITEM.get());
+                output.accept(ICE_CREAM_ITEM.get());
+                output.accept(ICE_CREAM_BLOCK_ITEM.get());
             }).build());
 
     public fb(FMLJavaModLoadingContext context)

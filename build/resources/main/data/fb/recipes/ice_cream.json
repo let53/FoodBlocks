@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    " M ",
+    " L "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:sugar"
+    },
+    "L": {
+      "item": "minecraft:ice"
+},
+    "M": {
+      "item": "minecraft:milk_bucket"
+}
+  },
+  "result": {
+    "item": "fb:ice_cream",
+    "count": 1
+  }
+}

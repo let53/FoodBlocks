@@ -33,5 +33,7 @@
   "block.fb.rotten_flesh_block": "Блок гнилой плоти",
   "block.fb.spider_eye_block": "Блок паучих глаз",
   "item.fb.mandarin": "Мандарин",
-  "block.fb.mandarin_block": "Блок мандаринов"
+  "block.fb.mandarin_block": "Блок мандаринов",
+  "item.fb.ice_cream": "Мороженое",
+  "block.fb.ice_cream_block": "Блок мороженого"
 }
